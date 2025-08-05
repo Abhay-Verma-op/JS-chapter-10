@@ -1,3 +1,5 @@
+// In JavaScript, cookies are used to store small pieces of data (like user preferences, session data, etc.) on the user's browser.
+
 console.log(document.cookie);
 document.cookie = "name=harry12123212";
 document.cookie = "name2=harry1212321255";
